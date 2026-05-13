@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Click Speed Test</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <nav class="top-nav">
+        <div class="nav-content">
+
+        </div>
+    </nav>
+
+    <main class="container">
+        <header class="hero-band">
+            <h1 class="display-xl">Click Speed Test</h1>
+            <p class="title-md">10秒間に何回クリックできるか測定します。ボタンをクリックするとスタートします。</p>
+        </header>
+
+        <section class="test-area">
+            <div class="stats-container">
+                <div class="stat-box">
+                    <span class="caption-uppercase">TIME LEFT</span>
+                    <div id="time-display" class="stat-callout">10.0</div>
+                </div>
+                <div class="stat-box">
+                    <span class="caption-uppercase">CLICKS</span>
+                    <div id="click-display" class="stat-callout">0</div>
+                </div>
+            </div>
+
+            <button id="click-btn" class="button-primary-massive">
+                CLICK TO START
+            </button>
+
+            <div id="result-card" class="feature-card-dark hidden">
+                <h2 class="title-lg">Test Complete!</h2>
+                <div class="result-stats">
+                    <span class="caption-uppercase">YOUR SCORE (CPS)</span>
+                    <div id="cps-display" class="stat-callout">0.0</div>
+                </div>
+                <button id="reset-btn" class="button-secondary">Try Again</button>
+            </div>
+        </section>
+
+        <section class="code-section">
+            <div class="code-window-card">
+                <div class="code-header">
+                    <span class="dot red"></span>
+                    <span class="dot yellow"></span>
+                    <span class="dot green"></span>
+                </div>
+                <pre><code><span class="keyword">function</span> <span class="function">calculateCPS</span>(clicks, time) {
+    <span class="keyword">return</span> (clicks / time).<span class="method">toFixed</span>(<span class="number">2</span>);
+}
+
+<span class="comment">// Benchmark duration</span>
+<span class="keyword">const</span> timeLimit = <span class="number">10.0</span>;</code></pre>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>© 2026 yumis2003-ops</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
